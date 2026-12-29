@@ -56,6 +56,9 @@ the offline agent container and the oracle/empty-submission path. It is not
 the EMR task. On the authoring host the oracle run scored 1.0 and the empty
 `nop` run scored 0.0.
 
+`SOURCE_VERIFICATION.md` records the upstream OHDSI dbt-synthea baseline
+verification (29 seeds, 87 models, 1,601 tests) and the small incremental PoC.
+
 ## Source and licence
 
 All code and test fixtures in this repository were written for this sample.
