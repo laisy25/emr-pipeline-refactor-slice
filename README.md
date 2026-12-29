@@ -51,6 +51,11 @@ references/retractions, CSV quirks, de-identification, incremental runs,
 crash/resume, and a linear-time merge over 8,000 observations. The current run
 finishes in about two seconds on a laptop-class container.
 
+`harbor-offline-smoke/` is a separate minimal Harbor 0.31.0 task used to verify
+the offline agent container and the oracle/empty-submission path. It is not
+the EMR task. On the authoring host the oracle run scored 1.0 and the empty
+`nop` run scored 0.0.
+
 ## Source and licence
 
 All code and test fixtures in this repository were written for this sample.
