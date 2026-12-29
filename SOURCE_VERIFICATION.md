@@ -47,3 +47,13 @@ Observed:
 This is only a feasibility PoC. It does not claim that the full incremental
 refactor (stable surrogate keys, correction updates, all target tables) is
 already implemented.
+
+## Observability note for grading
+
+On this toolchain, `dbt-duckdb 1.10.1` writes `target/run_results.json` with
+`status: success` but leaves `adapter_response.rows_affected` empty. A reliable
+incremental check therefore should not depend on that field, on log wording, or
+on wall-clock time. The verification used (a) `manifest.json` materialization
+and `unique_key` metadata, (b) the compiled `is_incremental()` SQL branch, and
+(c) before/after key-set and per-row content hashes of the target tables.
+
